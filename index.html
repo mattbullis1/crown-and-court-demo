@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#182722">
+  <title>Crown &amp; Court</title>
+  <script type="module" crossorigin src="./assets/index-DRv9UyGt.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-Cea6mxDz.css">
+</head>
+<body data-stage="day">
+  <div id="kingdom" aria-hidden="true">
+    <div class="cloud cloud-first"></div>
+    <div class="cloud cloud-second"></div>
+    <div class="cloud cloud-third"></div>
+  </div>
+  <main class="layout">
+    <header class="masthead">
+      <span class="folio">A storybook slot</span>
+      <h1>Crown <em>&amp;</em> Court</h1>
+      <p class="chapter" id="chapter">The Golden Court</p>
+    </header>
+    <section class="cabinet" aria-label="Slot machine">
+      <div class="cabinet-top">
+        <span aria-hidden="true">✦</span>
+        <span id="balance"><b id="credits">30</b> play credits</span>
+        <span aria-hidden="true">✦</span>
+      </div>
+      <div class="reel-frame">
+        <div id="reels" aria-hidden="true"></div>
+      </div>
+      <ul id="symbols" class="symbol-captions" aria-label="Reel symbols"></ul>
+      <div class="action">
+        <p id="result" role="status">Three reels · One credit per spin</p>
+        <button id="spin" type="button" disabled>Spin <span aria-hidden="true">✧</span></button>
+      </div>
+    </section>
+    <nav class="below" aria-label="Game controls">
+      <button id="show-paytable" type="button">Payouts</button>
+      <button id="sound" type="button" aria-pressed="true">Sound on</button>
+      <button id="office" type="button" aria-pressed="true">Office ambience on</button>
+      <button id="restart" type="button">New game</button>
+    </nav>
+    <section id="preview" hidden>
+      <p>Choose a stage and cast to preview the artwork.</p>
+      <div id="stage-buttons"></div>
+      <div id="cast-buttons" aria-label="Painted symbols"></div>
+    </section>
+    <dialog id="paytable">
+      <div class="dialog-head"><h2>Royal payouts</h2><form method="dialog"><button aria-label="Close payouts">×</button></form></div>
+      <p>Match three on the center line. Two crowns also pay.</p>
+      <dl id="payouts"></dl>
+    </dialog>
+    <dialog id="new-game">
+      <div class="dialog-head"><h2>Start a new game?</h2><form method="dialog"><button aria-label="Cancel new game">×</button></form></div>
+      <p>Your balance will return to 30 play credits.</p>
+      <form method="dialog" class="confirm"><button value="cancel">Cancel</button><button value="restart">New game</button></form>
+    </dialog>
+  </main>
+</body>
+</html>
